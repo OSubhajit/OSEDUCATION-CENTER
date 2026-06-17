@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="description" content="OSEDUCATION CENTER — Professional IT training in Goalpara, Assam. 12+ courses including Cybersecurity, Python, Full Stack Web, Cloud, AI, Data Science and more."/>
+<title>OSEDUCATION CENTER — IT Training, Goalpara, Assam</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+<style>
+:root{--k:#0A0A0A;--w:#FFF;--g:#F4F4F4;--lg:#E5E5E5;--m:#888;--a:#0047FF;--al:#EEF2FF;--gn:#00A86B;--or:#FF6B00;--rd:#CC0000;--wa:#25D366;--nh:64px;--dp:'Space Grotesk',sans-serif;--bd:'Inter',sans-serif}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}body{font-family:var(--bd);background:var(--w);color:var(--k);overflow-x:hidden}
+a{text-decoration:none;color:inherit}button{border:none;cursor:pointer;background:none;font-family:inherit;color:inherit}
+*:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.te{font-family:var(--dp);font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.th{font-family:var(--dp);font-size:clamp(2.8rem,9vw,7.5rem);font-weight:700;line-height:.9;letter-spacing:-.03em}
+.td{font-family:var(--dp);font-size:clamp(1.9rem,4.5vw,3.4rem);font-weight:700;line-height:1;letter-spacing:-.02em}
+.tds{font-family:var(--dp);font-size:clamp(1.3rem,2.5vw,1.85rem);font-weight:700;line-height:1.1;letter-spacing:-.01em}
+.tb{font-size:1rem;line-height:1.65}.ts{font-size:.875rem;line-height:1.55}
+.cm{color:var(--m)}.cw{color:var(--w)}.ca{color:var(--a)}
+.mt8{margin-top:8px}.mt12{margin-top:12px}.mt16{margin-top:16px}.mt24{margin-top:24px}
+.mt32{margin-top:32px}.mt40{margin-top:40px}.mt48{margin-top:48px}
+.mb8{margin-bottom:8px}.mb16{margin-bottom:16px}.mb24{margin-bottom:24px}.mb32{margin-bottom:32px}
+.wp{max-width:1200px;margin:0 auto;padding:0 24px}
+.S{padding:80px 0}.Slg{padding:112px 0}.Ssm{padding:48px 0}
+.dark{background:var(--k);color:var(--w)}.bgr{background:var(--g)}
+.bdt{border-top:2px solid var(--k)}.bdb{border-bottom:2px solid var(--k)}
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--dp);font-size:.78rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:14px 28px;border:2px solid var(--k);cursor:pointer;transition:background .12s,color .12s,border-color .12s;white-space:nowrap}
+.bp{background:var(--k);color:var(--w)}.bp:hover{background:#222}
+.bo{background:transparent;color:var(--k)}.bo:hover{background:var(--k);color:var(--w)}
+.ba{background:var(--a);color:var(--w);border-color:var(--a)}.ba:hover{background:#0035D0;border-color:#0035D0}
+.bw{background:var(--w);color:var(--k);border-color:var(--w)}.bw:hover{background:transparent;color:var(--w)}
+.bgw{background:transparent;color:var(--w);border-color:rgba(255,255,255,.35)}.bgw:hover{border-color:var(--w);background:rgba(255,255,255,.08)}
+.bwa{background:var(--wa);color:var(--w);border-color:var(--wa)}.bwa:hover{background:#1EBB58}
+.bwi{width:100%}.blg{padding:17px 36px;font-size:.85rem}
+/* BADGES */
+.badge{display:inline-block;font-family:var(--dp);font-size:.58rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:3px 9px;border:1.5px solid}
+.bb{color:var(--gn);border-color:var(--gn);background:#E6F8F2}
+.bi{color:var(--or);border-color:var(--or);background:#FFF3E6}
+.bav{color:var(--rd);border-color:var(--rd);background:#FFE6E6}
+.bs{color:var(--a);border-color:var(--a);background:var(--al)}
+/* NAV */
+#nav{position:fixed;top:0;left:0;right:0;z-index:200;height:var(--nh);background:var(--w);border-bottom:2px solid var(--k);display:flex;align-items:stretch}
+.ni{display:flex;align-items:stretch;justify-content:space-between;width:100%;max-width:1200px;margin:0 auto;padding:0 24px}
+.nl{font-family:var(--dp);font-size:1rem;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center}
+.nl .os{color:var(--a)}
+.nls{display:flex;align-items:stretch}
+.nls a{font-family:var(--dp);font-size:.7rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:0 14px;display:flex;align-items:center;border-left:1px solid var(--lg);transition:background .12s,color .12s}
+.nls a:hover,.nls a.active{background:var(--k);color:var(--w)}
+.np{font-family:var(--dp);font-size:.7rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:0 18px;display:flex;align-items:center;background:var(--a);color:var(--w);border-left:2px solid var(--k);cursor:pointer;transition:background .12s}
+.np:hover{background:#0035D0}
+#hm{display:none;flex-direction:column;justify-content:center;gap:5px;padding:0 8px;cursor:pointer}
+#hm span{display:block;width:22px;height:2px;background:var(--k);transition:all .2s}
+#hm.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+#hm.open span:nth-child(2){opacity:0}
+#hm.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+#mm{display:none;position:fixed;top:var(--nh);left:0;right:0;bottom:0;background:var(--w);z-index:199;flex-direction:column;overflow-y:auto;border-top:1px solid var(--lg)}
+#mm.open{display:flex}
+#mm a,#mm button{font-family:var(--dp);font-size:1.4rem;font-weight:700;padding:20px 24px;border-bottom:1px solid var(--lg);text-align:left;cursor:pointer;transition:background .1s}
+#mm a:hover,#mm button:hover{background:var(--g)}
+#mm a.active{color:var(--a)}
+#mm .mmp{background:var(--a);color:var(--w)}
+/* PAGES */
+.page{display:none;padding-top:var(--nh)}.page.active{display:block}
+/* SCROLL PROGRESS */
+#sprg{position:fixed;top:var(--nh);left:0;height:3px;background:var(--a);width:0;z-index:199;transition:width .1s linear;pointer-events:none;display:none}
+/* MARQUEE */
+.mq{background:var(--a);overflow:hidden;border-top:2px solid var(--k);border-bottom:2px solid var(--k);padding:13px 0}
+.mqt{display:flex;animation:mqs 28s linear infinite;width:max-content}
+.mqi{font-family:var(--dp);font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--w);white-space:nowrap;padding:0 30px;display:flex;align-items:center;gap:30px}
+.mqi::after{content:"✦";font-size:.5rem}
+@keyframes mqs{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+/* BORDER-GRID */
+.bgl{border-left:2px solid var(--k);border-top:2px solid var(--k)}
+.bgld{border-left:1px solid #2A2A2A;border-top:1px solid #2A2A2A}
+/* COURSE CARDS */
+.cg{display:grid;grid-template-columns:repeat(3,1fr)}
+.cc{padding:28px;border-right:2px solid var(--k);border-bottom:2px solid var(--k);cursor:pointer;will-change:transform}
+.cc:hover{background:var(--k);color:var(--w)}
+.cc:hover .bb{background:transparent;color:#00FF90;border-color:#00FF90}
+.cc:hover .bi{background:transparent;color:#FFAA44;border-color:#FFAA44}
+.cc:hover .bav{background:transparent;color:#FF6666;border-color:#FF6666}
+.cc:hover .cc-dur,.cc:hover .cc-dsc{color:#888}
+.cc:hover .cc-sal{color:var(--w)}
+.cc:hover .cc-enr{background:var(--w);color:var(--k);border-color:var(--w)}
+.cc-num{font-family:var(--dp);font-size:.6rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--m);margin-bottom:11px}
+.cc-nm{font-family:var(--dp);font-size:1rem;font-weight:700;line-height:1.15;margin:10px 0 13px}
+.cc-dur{font-size:.78rem;color:var(--m);margin-bottom:10px}
+.cc-dsc{font-size:.8rem;line-height:1.5;color:#555;margin-bottom:17px}
+.cc-ft{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.cc-sal{font-family:var(--dp);font-size:1rem;font-weight:700}
+.cc-enr{font-family:var(--dp);font-size:.65rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:8px 16px;border:2px solid var(--k);background:transparent;color:var(--k);cursor:pointer;transition:background .12s,color .12s,border-color .12s;white-space:nowrap;flex-shrink:0}
+.cc-enr:hover{background:var(--k);color:var(--w)}
+/* WHY */
+.wg{display:grid;grid-template-columns:repeat(3,1fr)}
+.wc{padding:32px 26px;border-right:1px solid #2A2A2A;border-bottom:1px solid #2A2A2A}
+.wc-ic{font-size:1.7rem;margin-bottom:14px}
+.wc-t{font-family:var(--dp);font-size:.95rem;font-weight:700;color:var(--w);margin-bottom:8px}
+.wc-x{font-size:.82rem;color:#888;line-height:1.6}
+/* UPCOMING */
+.ug{display:grid;grid-template-columns:repeat(5,1fr)}
+.uc{padding:22px 18px;border-right:2px solid var(--k);border-bottom:2px solid var(--k)}
+.uc-nm{font-family:var(--dp);font-size:.92rem;font-weight:700;margin:9px 0 5px}
+.uc-sb{font-size:.78rem;color:var(--m)}
+/* STATS */
+.sb{background:var(--w);border-top:2px solid var(--k);border-bottom:2px solid var(--k)}
+.sbi{display:grid;grid-template-columns:repeat(4,1fr);max-width:1200px;margin:0 auto}
+.si{padding:34px 24px;border-right:2px solid var(--k);border-bottom:2px solid var(--k);text-align:center}
+.si-n{font-family:var(--dp);font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:700;line-height:1}
+.si-l{font-size:.75rem;color:var(--m);margin-top:6px;text-transform:uppercase;letter-spacing:.05em}
+/* HERO */
+.hero{background:var(--k);position:relative;overflow:hidden;min-height:calc(100vh - var(--nh));display:flex;align-items:center;padding:80px 0}
+.hgh{position:absolute;right:-60px;top:50%;transform:translateY(-50%);font-family:var(--dp);font-size:clamp(220px,36vw,440px);font-weight:700;color:rgba(255,255,255,.04);line-height:1;pointer-events:none;user-select:none;will-change:transform}
+.hi{position:relative;z-index:1}
+.hey{display:flex;align-items:center;gap:10px;margin-bottom:22px}
+.hd{width:8px;height:8px;background:var(--a);border-radius:50%;flex-shrink:0}
+.hh1{color:var(--w);margin-bottom:18px}
+.hh1 em{color:var(--a);font-style:normal}
+.hsb{color:#888;font-size:1rem;line-height:1.6;max-width:460px;margin-bottom:38px}
+.hac{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:52px}
+.hst{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #222;padding-top:36px}
+.hsi{padding-right:28px;border-right:1px solid #222}
+.hsi:last-child{border-right:none}
+.hsin{font-family:var(--dp);font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;color:var(--w);line-height:1}
+.hsil{font-size:.7rem;color:#666;margin-top:5px;text-transform:uppercase;letter-spacing:.05em}
+/* PAGE HERO */
+.ph{background:var(--k);padding:60px 0 56px}
+.ph .td{color:var(--w)}.ph .te{color:#555;margin-bottom:12px}
+.ph .sub{color:#777;font-size:1rem;line-height:1.6;max-width:480px;margin-top:12px}
+/* FILTER */
+.fbar{position:sticky;top:var(--nh);z-index:10;background:var(--w);border-bottom:2px solid var(--k)}
+.fbi{display:flex;overflow-x:auto;scrollbar-width:none}.fbi::-webkit-scrollbar{display:none}
+.fb{font-family:var(--dp);font-size:.7rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:15px 22px;border:none;border-right:2px solid var(--k);background:transparent;color:var(--k);cursor:pointer;white-space:nowrap;transition:background .12s,color .12s}
+.fb:hover,.fb.active{background:var(--k);color:var(--w)}
+/* ABOUT */
+.ag{display:grid;grid-template-columns:1fr 1fr}
+.ac{padding:38px;border-right:2px solid var(--k);border-bottom:2px solid var(--k)}
+.ac:nth-child(even){border-right:none}
+.ac.full{grid-column:1/-1;border-right:none}
+.ac-big{font-family:var(--dp);font-size:3rem;font-weight:700;color:var(--a);line-height:1}
+.ac-h{font-family:var(--dp);font-size:1.2rem;font-weight:700;margin-bottom:10px}
+.ac-t{font-size:.9rem;line-height:1.7;color:#444}
+/* FACILITIES */
+.fg{display:grid;grid-template-columns:repeat(4,1fr)}
+.fc{padding:26px 22px;border-right:2px solid var(--k);border-bottom:2px solid var(--k)}
+.fc-ic{font-size:1.6rem;margin-bottom:11px}
+.fc-t{font-family:var(--dp);font-size:.92rem;font-weight:700;margin-bottom:7px}
+.fc-x{font-size:.8rem;color:#555;line-height:1.55}
+/* GALLERY */
+.gg{display:grid;grid-template-columns:repeat(3,1fr)}
+.gc{aspect-ratio:4/3;border-right:2px solid var(--k);border-bottom:2px solid var(--k);background:var(--g);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:11px;cursor:pointer;transition:background .12s,color .12s}
+.gc:hover{background:var(--k);color:var(--w)}
+.gc-ic{font-size:1.9rem}.gc-lb{font-family:var(--dp);font-size:.72rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
+/* EVENTS */
+.ev{display:flex;gap:22px;padding:22px 0;border-bottom:2px solid var(--k);align-items:flex-start}
+.ev:first-child{border-top:2px solid var(--k)}
+.evd{text-align:center;min-width:56px;flex-shrink:0}
+.evm{font-family:var(--dp);font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--a)}
+.evdy{font-family:var(--dp);font-size:2rem;font-weight:700;line-height:1}
+.evt{font-family:var(--dp);font-size:1rem;font-weight:700;margin-bottom:4px}
+.evs{font-size:.82rem;color:var(--m)}
+/* CONTACT */
+.cng{display:grid;grid-template-columns:1fr 1.4fr}
+.ci{padding:44px 32px;background:var(--k);color:var(--w);border-right:2px solid var(--k);border-bottom:2px solid var(--k)}
+.cf{padding:44px 32px;border-bottom:2px solid var(--k)}
+.cil{font-family:var(--dp);font-size:.58rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#666;margin-bottom:3px}
+.civ{font-family:var(--dp);font-size:.9rem;font-weight:600;color:var(--w)}
+.cir{display:flex;gap:13px;align-items:flex-start;margin-bottom:22px}
+.cic{font-size:1rem;flex-shrink:0;margin-top:2px}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:14px}.fg2{margin-bottom:18px}
+.fl{font-family:var(--dp);font-size:.65rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:7px}
+.fi,.fs,.ft{width:100%;padding:12px 13px;border:2px solid var(--k);font-family:var(--bd);font-size:.9rem;background:var(--w);color:var(--k);outline:none;transition:border-color .12s;appearance:none}
+.fi:focus,.fs:focus,.ft:focus{border-color:var(--a)}
+.ft{min-height:108px;resize:vertical}
+.fs{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%230A0A0A'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;padding-right:38px}
+.fok{display:none;background:#E6F8F2;border:2px solid var(--gn);padding:14px;margin-bottom:14px;font-size:.88rem;font-family:var(--dp);font-weight:600}
+.fok.show{display:block}
+/* PAYMENT */
+.pg{display:grid;grid-template-columns:repeat(5,1fr)}
+.pc{padding:26px 18px;border-right:2px solid var(--k);border-bottom:2px solid var(--k);text-align:center}
+.pc-ic{font-size:1.7rem;margin-bottom:9px}
+.pc-nm{font-family:var(--dp);font-size:.88rem;font-weight:700}
+.pc-sb{font-size:.74rem;color:var(--m);margin-top:3px}
+/* CTA */
+.ctsp{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.ctac{display:flex;flex-direction:column;gap:11px}
+/* PORTAL */
+.port{background:var(--k);min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:80px 24px}
+.porti{max-width:460px}
+/* 
+   COURSE DETAIL
+ */
+.cd-hero{background:var(--k);padding:56px 0 60px}
+.cd-back{font-family:var(--dp);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#666;padding:10px 0;display:inline-flex;align-items:center;gap:8px;cursor:pointer;transition:color .12s;margin-bottom:24px}
+.cd-back:hover{color:var(--a)}
+.cd-bread{font-family:var(--dp);font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#444;margin-bottom:20px}
+.cd-bread span{color:var(--a)}
+.cd-hg{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:start;margin-top:12px}
+.cd-ti{font-family:var(--dp);font-size:clamp(1.8rem,4.5vw,3.2rem);font-weight:700;color:var(--w);margin:14px 0 10px;line-height:1;letter-spacing:-.025em}
+.cd-tag{font-size:1rem;color:#999;margin:10px 0 28px;line-height:1.6;max-width:500px}
+.cd-acts{display:flex;flex-wrap:wrap;gap:12px}
+.cd-meta{border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03)}
+.cd-ms{padding:20px 24px;border-bottom:1px solid rgba(255,255,255,.08)}
+.cd-ms:last-child{border-bottom:none}
+.cd-msv{font-family:var(--dp);font-size:1.3rem;font-weight:700;color:var(--w);line-height:1}
+.cd-msl{font-size:.72rem;color:#555;margin-top:5px;text-transform:uppercase;letter-spacing:.05em}
+/* Quick stats */
+.cd-qk{border:2px solid var(--k)}
+.cd-qki{padding:20px 24px;border-bottom:2px solid var(--k);display:flex;align-items:center;gap:16px}
+.cd-qki:last-child{border-bottom:none}
+.cd-qkic{font-size:1.5rem}
+.cd-qkv{font-family:var(--dp);font-size:1.1rem;font-weight:700;line-height:1}
+.cd-qkl{font-size:.72rem;color:var(--m);margin-top:3px;text-transform:uppercase;letter-spacing:.04em}
+/* Objectives */
+.obg{display:grid;grid-template-columns:repeat(3,1fr)}
+.obi{padding:24px;border-right:2px solid var(--k);border-bottom:2px solid var(--k)}
+.obt{font-size:.9rem;color:var(--a);margin-bottom:10px;font-weight:700;font-family:var(--dp)}
+.obx{font-size:.87rem;line-height:1.6;color:#333}
+/* Timeline */
+.tl{padding-left:28px;position:relative}
+.tl::before{content:'';position:absolute;left:7px;top:0;bottom:0;width:2px;background:var(--lg)}
+.tli{position:relative;padding:20px 0 20px 24px;border-bottom:1px solid var(--lg)}
+.tli:last-child{border-bottom:none}
+.tli::before{content:'';position:absolute;left:-23px;top:25px;width:10px;height:10px;border:2px solid var(--a);background:var(--w);border-radius:50%}
+.tlw{font-family:var(--dp);font-size:.62rem;font-weight:700;color:var(--a);letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.tlt{font-family:var(--dp);font-size:1rem;font-weight:700;margin-bottom:5px}
+.tlx{font-size:.85rem;color:#555;line-height:1.6}
+/* Included + Certs */
+.icg{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.incl{list-style:none}
+.incl li{padding:11px 0;border-bottom:1px solid var(--lg);display:flex;align-items:flex-start;gap:10px;font-size:.9rem;line-height:1.5}
+.incl li::before{content:'✓';color:var(--gn);font-weight:700;font-family:var(--dp);flex-shrink:0;margin-top:1px}
+.cert-item{padding:16px 0;border-bottom:1px solid var(--lg)}
+.cert-item:last-child{border-bottom:none}
+.cert-nm{font-family:var(--dp);font-size:1rem;font-weight:700}
+.cert-mt{font-size:.8rem;color:var(--m);margin-top:4px}
+.cert-co{color:var(--a);font-weight:700;font-family:var(--dp)}
+/* Projects */
+.prj{display:flex;gap:20px;padding:22px 0;border-bottom:1px solid #1E1E1E;align-items:flex-start}
+.prj:first-child{border-top:1px solid #1E1E1E}
+.prj-n{font-family:var(--dp);font-size:2rem;font-weight:700;color:rgba(255,255,255,.1);line-height:1;flex-shrink:0;min-width:52px}
+.prj-t{font-family:var(--dp);font-size:.95rem;font-weight:700;color:var(--w);margin-bottom:5px}
+.prj-x{font-size:.88rem;line-height:1.6;color:#CCC}
+/* Enroll CTA */
+.cd-cta{background:var(--a);color:var(--w);padding:64px 0;text-align:center}
+/* FOOTER */
+#footer{background:var(--k);color:var(--w);border-top:2px solid var(--a);padding:56px 0 32px}
+.ftg{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px;margin-bottom:44px}
+.ftl{font-family:var(--dp);font-size:1.1rem;font-weight:700;margin-bottom:11px}
+.ftl .os{color:var(--a)}.ftd{font-size:.82rem;color:#888;line-height:1.7}
+.fth{font-family:var(--dp);font-size:.6rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--a);margin-bottom:14px}
+.ftls{display:flex;flex-direction:column;gap:9px}
+.ftls a,.ftls button{font-size:.82rem;color:#888;transition:color .12s;text-align:left}
+.ftls a:hover,.ftls button:hover{color:var(--w)}
+.ftb{display:flex;justify-content:space-between;align-items:center;padding-top:24px;border-top:1px solid #1E1E1E;flex-wrap:wrap;gap:10px}
+.ftb p{font-size:.76rem;color:#555}
+/* WA FLOAT */
+#waf{position:fixed;bottom:26px;right:26px;z-index:300;width:54px;height:54px;background:var(--wa);border:2px solid var(--k);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.35rem;box-shadow:0 4px 16px rgba(37,211,102,.35);transition:transform .18s,box-shadow .18s}
+#waf:hover{transform:scale(1.1);box-shadow:0 6px 24px rgba(37,211,102,.5)}
+/* 
+   SCROLL REVEAL ANIMATIONS
+ */
+[data-r]{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+[data-r="l"]{transform:translateX(-28px)}
+[data-r="r"]{transform:translateX(28px)}
+[data-r="s"]{transform:scale(.95)}
+[data-r].in{opacity:1;transform:none}
+/* 
+   RESPONSIVE
+ */
+@media(max-width:1024px){
+  .cg{grid-template-columns:repeat(2,1fr)}
+  .wg{grid-template-columns:repeat(2,1fr)}
+  .ftg{grid-template-columns:1fr 1fr;gap:28px}
+  .cd-hg{grid-template-columns:1fr;gap:32px}
+  .obg{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+  :root{--nh:58px}
+  .nls,.np{display:none!important}
+  #hm{display:flex}
+  .hst{grid-template-columns:1fr 1fr;row-gap:22px}
+  .hsi{padding-right:0;border-right:none}
+  .sbi{grid-template-columns:1fr 1fr}.si:nth-child(2n){border-right:none}
+  .cg{grid-template-columns:1fr}
+  .wg{grid-template-columns:1fr}
+  .ug{grid-template-columns:1fr 1fr}
+  .ag{grid-template-columns:1fr}.ac{border-right:none}
+  .gg{grid-template-columns:1fr 1fr}
+  .fg{grid-template-columns:1fr 1fr}.fc:nth-child(even){border-right:none}
+  .cng{grid-template-columns:1fr}.ci{border-right:none}
+  .pg{grid-template-columns:1fr}.pc{border-right:none}
+  .ctsp{grid-template-columns:1fr;gap:36px}
+  .ftg{grid-template-columns:1fr 1fr}
+  .fr{grid-template-columns:1fr}
+  .obg{grid-template-columns:1fr}
+  .icg{grid-template-columns:1fr}
+  .cd-hg{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+  .ug{grid-template-columns:1fr}.gg{grid-template-columns:1fr}
+  .fg{grid-template-columns:1fr}.fc{border-right:none}
+  .sbi{grid-template-columns:1fr}.si{border-right:none}
+  .ftg{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav"><div class="ni">
+  <a class="nl" href="#" onclick="event.preventDefault();gp('home')"><span class="os">OS</span>EDUCATION CENTER</a>
+  <div class="nls">
+    <a href="#" class="active" onclick="event.preventDefault();gp('home',this)">Home</a>
+    <a href="#" onclick="event.preventDefault();gp('courses',this)">Courses</a>
+    <a href="#" onclick="event.preventDefault();gp('about',this)">About</a>
+    <a href="#" onclick="event.preventDefault();gp('gallery',this)">Gallery</a>
+    <a href="#" onclick="event.preventDefault();gp('contact',this)">Contact</a>
+    <button class="np" onclick="gp('portal')">Student Portal →</button>
+  </div>
+  <button id="hm" onclick="tmm()" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></nav>
+<div id="mm">
+  <a href="#" onclick="event.preventDefault();gp('home',this);tmm()">Home</a>
+  <a href="#" onclick="event.preventDefault();gp('courses',this);tmm()">Courses</a>
+  <a href="#" onclick="event.preventDefault();gp('about',this);tmm()">About</a>
+  <a href="#" onclick="event.preventDefault();gp('gallery',this);tmm()">Gallery</a>
+  <a href="#" onclick="event.preventDefault();gp('contact',this);tmm()">Contact</a>
+  <button class="mmp" onclick="gp('portal');tmm()">Student Portal →</button>
+</div>
+<div id="sprg"></div>
+
+<!-- HOME  -->
+<div class="page active" id="page-home">
+<section class="hero">
+  <div class="hgh" id="hghost">12</div>
+  <div class="wp hi">
+    <div class="hey"><div class="hd"></div><span class="te cm">Goalpara, Assam · India · Est. 2024</span></div>
+    <h1 class="th hh1">BUILD A<br/>CAREER IN<br/><em>TECH.</em></h1>
+    <p class="hsb">12+ industry-ready IT courses. Hands-on training from complete beginner to certified professional — right here in Goalpara.</p>
+    <div class="hac">
+      <button class="btn ba blg" onclick="gp('courses')">Explore 12 Courses</button>
+      <a href="https://wa.me/916026705234?text=Hi%2C%20I%20want%20to%20enroll%20at%20OSEDUCATION%20CENTER" class="btn bwa blg" target="_blank" rel="noopener"> WhatsApp Us</a>
+      <button class="btn bgw blg" onclick="gp('contact')">Enroll Now</button>
+    </div>
+    <div class="hst">
+      <div class="hsi"><div class="hsin">12+</div><div class="hsil">IT Courses</div></div>
+      <div class="hsi"><div class="hsin ca">₹15L</div><div class="hsil">Max Salary Potential</div></div>
+      <div class="hsi"><div class="hsin">500+</div><div class="hsil">Code Examples</div></div>
+      <div class="hsi"><div class="hsin">100%</div><div class="hsil">Hands-on Training</div></div>
+    </div>
+  </div>
+</section>
+<div class="mq"><div class="mqt"><div class="mqi">Cybersecurity</div><div class="mqi">Full Stack Web</div><div class="mqi">Python</div><div class="mqi">Cloud AWS</div><div class="mqi">AI Tools</div><div class="mqi">Data Science</div><div class="mqi">Flutter Mobile</div><div class="mqi">Docker</div><div class="mqi">Linux Admin</div><div class="mqi">Networking</div><div class="mqi">Git &amp; GitHub</div><div class="mqi">API Dev</div><div class="mqi">Cybersecurity</div><div class="mqi">Full Stack Web</div><div class="mqi">Python</div><div class="mqi">Cloud AWS</div><div class="mqi">AI Tools</div><div class="mqi">Data Science</div><div class="mqi">Flutter Mobile</div><div class="mqi">Docker</div><div class="mqi">Linux Admin</div><div class="mqi">Networking</div><div class="mqi">Git &amp; GitHub</div><div class="mqi">API Dev</div></div></div>
+<div class="sb"><div class="sbi"><div class="si"><div class="si-n">12</div><div class="si-l">IT Courses</div></div><div class="si"><div class="si-n">66</div><div class="si-l">Topics Covered</div></div><div class="si"><div class="si-n">500+</div><div class="si-l">Code Examples</div></div><div class="si"><div class="si-n ca">₹3–15L</div><div class="si-l">Annual Salary Range</div></div></div></div>
+<section class="S" data-r><div class="wp"><div style="display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:40px;flex-wrap:wrap"><div><p class="te cm mb8">Our Programs</p><h2 class="td">Featured Courses</h2></div><button class="btn bo" onclick="gp('courses')">View All 12 Courses →</button></div><div class="cg bgl" id="hgrid"></div></div></section>
+<section class="S dark" data-r><div class="wp"><p class="te mb8" style="color:#444">Why Choose Us</p><h2 class="td cw mt12">We Train You<br/>for the Real World</h2><div class="wg bgld mt40"><div class="wc"><div class="wc-ic"></div><div class="wc-t">100% Practical</div><div class="wc-x">Every course runs on real tools, real code, real projects. No dry theory without application.</div></div><div class="wc"><div class="wc-ic"></div><div class="wc-t">Career-Focused</div><div class="wc-x">Curriculum built around actual job descriptions with interview Q&amp;A and salary roadmaps.</div></div><div class="wc"><div class="wc-ic"></div><div class="wc-t">Certification Prep</div><div class="wc-x">Prepare for AWS, CEH, OSCP, CCNA, and Linux certifications that employers ask for.</div></div><div class="wc"><div class="wc-ic"></div><div class="wc-t">Local &amp; Trusted</div><div class="wc-x">Right here in Goalpara, Assam. Real instructors, real support — not just an online playlist.</div></div><div class="wc"><div class="wc-ic"></div><div class="wc-t">Smart Campus Portal</div><div class="wc-x">Digital portal for attendance, study materials, fee records, and results anytime.</div></div><div class="wc"><div class="wc-ic"></div><div class="wc-t">Flexible Payments</div><div class="wc-x">UPI, bank transfer, cash, and installment plans. Education shouldn't be a barrier.</div></div></div></div></section>
+<section class="S bgr bdt bdb" data-r><div class="wp"><div style="display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:40px;flex-wrap:wrap"><div><p class="te cm mb8">Coming Soon</p><h2 class="td">More Courses Launching</h2></div></div><div class="ug bgl"><div class="uc"><span class="badge bs">Upcoming</span><div class="uc-nm">Computer Fundamentals</div><div class="uc-sb">Perfect first course for beginners</div></div><div class="uc"><span class="badge bs">Upcoming</span><div class="uc-nm">MS Office Suite</div><div class="uc-sb">Word, Excel, PowerPoint, Outlook</div></div><div class="uc"><span class="badge bs">Upcoming</span><div class="uc-nm">Tally &amp; Accounting</div><div class="uc-sb">For finance &amp; commerce students</div></div><div class="uc"><span class="badge bs">Upcoming</span><div class="uc-nm">Graphic Design</div><div class="uc-sb">Photoshop, Canva, Illustrator</div></div><div class="uc"><span class="badge bs">Upcoming</span><div class="uc-nm">Digital Marketing</div><div class="uc-sb">SEO, Social Media, Google Ads</div></div></div><p class="ts cm mt24">Can't find your course? <a href="#" onclick="event.preventDefault();gp('contact')" class="ca">Suggest one →</a></p></div></section>
+<section class="S bdb" data-r><div class="wp"><div class="ctsp"><div><p class="te cm mb16">Ready to Start?</p><h2 class="td">Enroll Today &amp;<br/>Change Your Career</h2><p class="tb cm mt24">Walk into our center in Goalpara, send a WhatsApp message, or fill our form. We reply within 24 hours.</p></div><div class="ctac"><button class="btn bp bwi blg" onclick="gp('contact')" style="justify-content:center">Enroll Now — Free to Inquire</button><a href="https://wa.me/916026705234?text=Hi%2C%20I%20want%20to%20join%20OSEDUCATION%20CENTER" class="btn bwa bwi blg" style="justify-content:center" target="_blank" rel="noopener"> WhatsApp: +91-6026705234</a><button class="btn bo bwi blg" onclick="gp('courses')" style="justify-content:center">Browse All Courses →</button></div></div></div></section>
+</div>
+
+<!-- ═══════════════════════ COURSES ═══════════════════════ -->
+<div class="page" id="page-courses">
+<div class="ph"><div class="wp"><p class="te">Our Programs</p><h1 class="td mt12">All Courses</h1><p class="sub">12 industry-ready IT programs. Click any course card to see the full curriculum, projects, and certification paths.</p></div></div>
+<div class="fbar"><div class="fbi"><button class="fb active" onclick="flt('all',this)">All (12)</button><button class="fb" onclick="flt('beg',this)">Beginner (5)</button><button class="fb" onclick="flt('int',this)">Intermediate (5)</button><button class="fb" onclick="flt('adv',this)">Advanced (2)</button></div></div>
+<section class="S"><div class="wp"><div class="cg bgl" id="agrid"></div><div class="mt48" data-r><p class="te cm mb16">Coming Soon</p><h2 class="tds mb24">Upcoming Courses</h2><div class="ug bgl"><div class="uc"><span class="badge bs">Upcoming</span><div class="uc-nm">Computer Fundamentals</div><div class="uc-sb">Hardware, software, OS basics</div></div><div class="uc"><span class="badge bs">Upcoming</span><div class="uc-nm">MS Office Suite</div><div class="uc-sb">Word, Excel, PowerPoint</div></div><div class="uc"><span class="badge bs">Upcoming</span><div class="uc-nm">Tally &amp; Accounting</div><div class="uc-sb">Finance &amp; commerce</div></div><div class="uc"><span class="badge bs">Upcoming</span><div class="uc-nm">Graphic Design</div><div class="uc-sb">Photoshop, Canva</div></div><div class="uc"><span class="badge bs">Upcoming</span><div class="uc-nm">Digital Marketing</div><div class="uc-sb">SEO, Social, Ads</div></div></div></div></div></section>
+</div>
+
+<!-- ═══════════════════════ COURSE DETAIL ═══════════════════════ -->
+<div class="page" id="page-cd">
+<div class="cd-hero"><div class="wp">
+  <button class="cd-back" onclick="gp('courses')">← Back to Courses</button>
+  <div class="cd-bread">COURSES / <span id="cd-num">01</span></div>
+  <div class="cd-hg">
+    <div>
+      <span id="cd-badge" class="badge bb">Advanced</span>
+      <div class="cd-ti" id="cd-nm">Course Name</div>
+      <div class="cd-tag" id="cd-tag">Tagline</div>
+      <div class="cd-acts">
+        <button class="btn ba blg" onclick="gp('contact')">Enroll in This Course →</button>
+        <a href="https://wa.me/916026705234" class="btn bgw" target="_blank" rel="noopener"> WhatsApp</a>
+      </div>
+    </div>
+    <div class="cd-meta" id="cd-meta"></div>
+  </div>
+</div></div>
+<section class="S" data-r><div class="wp"><div style="display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start"><div><p class="te cm mb16">Overview</p><h2 class="tds mb16">About This Course</h2><p class="tb" id="cd-about" style="color:#444;line-height:1.75"></p></div><div class="cd-qk" id="cd-qk"></div></div></div></section>
+<section class="S bgr bdt bdb" data-r><div class="wp"><p class="te cm mb16">Learning Outcomes</p><h2 class="tds mb32">What You'll Learn</h2><div class="obg bgl" id="cd-obj"></div></div></section>
+<section class="S" data-r><div class="wp"><p class="te cm mb16">Course Content</p><h2 class="tds mb40">Full Curriculum</h2><div class="tl" id="cd-cur"></div></div></section>
+<section class="S bgr bdt bdb" data-r><div class="wp"><div class="icg"><div><p class="te cm mb16">Course Package</p><h2 class="tds mb24">What's Included</h2><ul class="incl" id="cd-incl"></ul></div><div><p class="te cm mb16">Exam Preparation</p><h2 class="tds mb24">Certifications</h2><div id="cd-cert"></div></div></div></div></section>
+<section class="S dark" data-r><div class="wp"><p class="te mb16" style="color:#444">Build Your Portfolio</p><h2 class="tds cw mb40">Project Ideas</h2><div id="cd-proj"></div></div></section>
+<div class="cd-cta"><div class="wp"><h2 class="td cw">Ready to Master<br/><span id="cd-cta-nm">This Course</span>?</h2><p style="color:rgba(255,255,255,.75);margin:20px auto;max-width:480px;font-size:1rem">Join OSEDUCATION CENTER in Goalpara, Assam. Enroll today or WhatsApp us for batch details and fee structure.</p><div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:32px"><button class="btn bw blg" onclick="gp('contact')">Enroll in This Course →</button><a href="https://wa.me/919999999999" class="btn bgw blg" target="_blank" rel="noopener">💬 WhatsApp Us</a></div></div></div>
+</div>
+
+<!-- ═══════════════════════ ABOUT ═══════════════════════ -->
+<div class="page" id="page-about">
+<div class="ph"><div class="wp"><p class="te">Our Story</p><h1 class="td mt12">About<br/>OSEDUCATION CENTER</h1><p class="sub">A computer education center built by a developer, for the next generation of Northeast India's tech talent.</p></div></div>
+<section class="S" data-r><div class="wp"><div class="ag bgl"><div class="ac"><div class="ac-h">Our Mission</div><div class="ac-t">To make world-class IT education accessible right here in Goalpara, Assam — bridging the gap between local talent and the global technology job market. Every student in Northeast India deserves skills that transform careers.</div></div><div class="ac"><div class="ac-h">Our Vision</div><div class="ac-t">To become Goalpara's most trusted technology training center, producing job-ready graduates who can compete nationally and internationally. Building a thriving community of tech professionals rooted in Assam.</div></div><div class="ac"><div class="ac-big">12+</div><div class="ac-h mt12">Professional Courses</div><div class="ac-t">From Cybersecurity to Flutter — each course is industry-aligned and built around what companies actually hire for.</div></div><div class="ac"><div class="ac-big">₹15L</div><div class="ac-h mt12">Max Salary Potential</div><div class="ac-t">Our students target Rs.3–15 LPA roles in India's growing IT sector with the right skills and certifications.</div></div><div class="ac full"><div class="ac-h">Why We Built This</div><div class="ac-t" style="max-width:680px">OSEDUCATION CENTER was founded on one belief: the next generation of Indian tech talent shouldn't have to travel to Bangalore or Delhi to get world-class training. Our curriculum mirrors what top tech companies actually hire for — practical, hands-on, and career-focused from day one.</div></div></div></div></section>
+<section class="S bgr bdt bdb" data-r><div class="wp"><p class="te cm mb16">Infrastructure</p><h2 class="tds">Our Facilities</h2><div class="fg bgl mt32"><div class="fc"><div class="fc-ic"></div><div class="fc-t">Computer Lab</div><div class="fc-x">Modern PCs for hands-on practice during every session.</div></div><div class="fc"><div class="fc-ic">📶</div><div class="fc-t">High-Speed Internet</div><div class="fc-x">Reliable broadband for cloud labs, downloads, and live tools.</div></div><div class="fc"><div class="fc-ic"></div><div class="fc-t">Study Materials</div><div class="fc-x">PDF guides, code examples, and notes with every course.</div></div><div class="fc"><div class="fc-ic">📱</div><div class="fc-t">Student Portal</div><div class="fc-x">Digital system for attendance, results, fee records, notices.</div></div></div></div></section>
+</div>
+
+<!-- ═══════════════════════ GALLERY ═══════════════════════ -->
+<div class="page" id="page-gallery">
+<div class="ph"><div class="wp"><p class="te">Gallery &amp; Events</p><h1 class="td mt12">Life at<br/>OSEDUCATION CENTER</h1></div></div>
+<section class="S"><div class="wp" data-r><p class="te cm mb24">Photo Gallery</p><div class="gg bgl"><div class="gc"><div class="gc-ic"></div><div class="gc-lb">Computer Lab</div></div><div class="gc"><div class="gc-ic">👨‍🏫</div><div class="gc-lb">Training Session</div></div><div class="gc"><div class="gc-ic"></div><div class="gc-lb">Certificate Day</div></div><div class="gc"><div class="gc-ic">🎓</div><div class="gc-lb">Student Projects</div></div><div class="gc"><div class="gc-ic"></div><div class="gc-lb">Workshops</div></div><div class="gc"><div class="gc-ic"></div><div class="gc-lb">Community</div></div></div><p class="ts cm mt16">📸 Real photos coming soon. Follow us on social media for live updates.</p>
+<div class="mt48"><p class="te cm mb24">Upcoming Events</p><div><div class="ev"><div class="evd"><div class="evm">Jul</div><div class="evdy">01</div></div><div><div class="evt">New Batch: Python + Automation</div><div class="evs">Beginner · 2–3 Months · Mon, Wed, Fri · 5:00–7:00 PM</div></div></div><div class="ev"><div class="evd"><div class="evm">Jul</div><div class="evdy">07</div></div><div><div class="evt">Free Workshop: Intro to Cybersecurity</div><div class="evs">Open to all · 2 hours · OSEDUCATION CENTER, Goalpara</div></div></div><div class="ev"><div class="evd"><div class="evm">Jul</div><div class="evdy">15</div></div><div><div class="evt">New Batch: Full Stack Web Development</div><div class="evs">Intermediate · 4–6 Months · Tue, Thu, Sat · 4:00–7:00 PM</div></div></div><div class="ev"><div class="evd"><div class="evm">Aug</div><div class="evdy">01</div></div><div><div class="evt">Seminar: Career in Tech — Northeast India</div><div class="evs">Free · All welcome · Goalpara, Assam</div></div></div></div><div class="mt32"><button class="btn bp" onclick="gp('contact')">Register for an Event</button></div></div></div></section>
+</div>
+
+<!-- ═══════════════════════ CONTACT ═══════════════════════ -->
+<div class="page" id="page-contact">
+<div class="ph"><div class="wp"><p class="te">Get in Touch</p><h1 class="td mt12">Enroll or Ask<br/>Anything</h1><p class="sub">Fill the form or WhatsApp us directly. We respond within 24 hours.</p></div></div>
+<section class="S" data-r><div class="wp"><div class="cng bgl"><div class="ci"><div class="tds cw mb32">Contact Details</div><div class="cir"><div class="cic"></div><div><div class="cil">Address</div><div class="civ">OSEDUCATION CENTER<br/>Goalpara, Assam — 783101</div></div></div><div class="cir"><div class="cic"></div><div><div class="cil">Phone</div><div class="civ">+91-60267 05234</div></div></div><div class="cir"><div class="cic"></div><div><div class="cil">WhatsApp</div><div class="civ">+91-60267 05234</div></div></div><div class="cir"><div class="cic"></div><div><div class="cil">Email</div><div class="civ">info@oseducation.in</div></div></div><div class="cir"><div class="cic">🕐</div><div><div class="cil">Hours</div><div class="civ">Mon–Sat · 10:00 AM – 7:00 PM</div></div></div><div class="mt32"><a href="https://wa.me/919999999999" class="btn bwa bwi" style="justify-content:center" target="_blank" rel="noopener">💬 Chat on WhatsApp</a></div></div><div class="cf"><p class="te cm mb24">Enrollment Inquiry</p><form id="eform" onsubmit="sbf(event)"><div class="fr"><div class="fg2"><label class="fl">Full Name *</label><input class="fi" type="text" placeholder="Your full name" required/></div><div class="fg2"><label class="fl">Phone / WhatsApp *</label><input class="fi" type="tel" placeholder="+91 XXXXX XXXXX" required/></div></div><div class="fg2"><label class="fl">Email Address</label><input class="fi" type="email" placeholder="your@email.com"/></div><div class="fg2"><label class="fl">Course Interested In *</label><select class="fs" required><option value="">— Select a course —</option><option>Cybersecurity &amp; Ethical Hacking</option><option>Full Stack Web Development</option><option>Python + Automation</option><option>Cloud Computing (AWS/Azure)</option><option>AI Tools &amp; Prompt Engineering</option><option>Bash Scripting &amp; Linux Admin</option><option>Git &amp; Version Control</option><option>Docker &amp; Containerization</option><option>Networking Fundamentals (CCNA)</option><option>Data Science &amp; Machine Learning</option><option>Mobile App Dev (Flutter)</option><option>API Development &amp; Integration</option><option>Computer Fundamentals (Upcoming)</option><option>MS Office Suite (Upcoming)</option><option>Not sure — help me choose</option></select></div><div class="fg2"><label class="fl">Message</label><textarea class="ft" placeholder="Tell us about your background or any questions..."></textarea></div><div class="fok" id="fok">✅ Inquiry received! We'll contact you within 24 hours via phone or WhatsApp.</div><button type="submit" class="btn bp bwi blg" style="justify-content:center">Send Inquiry →</button></form></div></div></div></section>
+<section class="S bgr bdt" data-r><div class="wp"><p class="te cm mb16">Fee Payment</p><h2 class="tds mb8">Flexible Payment Options</h2><p class="tb cm">Pay your course fees using any method that works for you.</p><div class="pg bgl mt32"><div class="pc"><div class="pc-ic"></div><div class="pc-nm">UPI</div><div class="pc-sb">GPay, PhonePe, Paytm</div></div><div class="pc"><div class="pc-ic"></div><div class="pc-nm">Bank Transfer</div><div class="pc-sb">NEFT / IMPS / RTGS</div></div><div class="pc"><div class="pc-ic"></div><div class="pc-nm">Card</div><div class="pc-sb">Debit &amp; Credit Cards</div></div><div class="pc"><div class="pc-ic">📅</div><div class="pc-nm">Installments</div><div class="pc-sb">EMI on select courses</div></div><div class="pc"><div class="pc-ic">💵</div><div class="pc-nm">Cash</div><div class="pc-sb">Pay at our center</div></div></div><p class="ts cm mt24">Fees vary by program. <a href="#" class="ca" onclick="event.preventDefault()">Contact us for fee structure →</a></p></div></section>
+</div>
+
+<!-- ═══════════════════════ PORTAL ═══════════════════════ -->
+<div class="page" id="page-portal">
+<div class="port"><div class="porti"><div style="font-size:3.5rem;margin-bottom:22px"></div><p class="te mb16" style="color:#555">OSEDUCATION CENTER</p><h1 class="td cw mb24">Student<br/>Portal</h1><p class="tb mb40" style="color:#888;max-width:380px;margin-left:auto;margin-right:auto">Access your attendance, results, study materials, and fee records. Log in with your student credentials.</p><div style="display:flex;flex-direction:column;gap:12px;max-width:340px;margin:0 auto"><a href="#" class="btn ba bwi blg" style="justify-content:center">Login to Student Portal →</a><a href="https://wa.me/919999999999?text=I+need+my+student+portal+login" class="btn bgw bwi" style="justify-content:center" target="_blank" rel="noopener">Need help? WhatsApp us</a></div><p class="ts mt32" style="color:#555">Don't have an account? You receive login credentials when you enroll.</p><p class="ts mt8"><a href="#" onclick="event.preventDefault();gp('contact')" class="ca">Enroll Now →</a></p></div></div>
+</div>
+
+<!-- FOOTER -->
+<footer id="footer">
+<div class="wp"><div class="ftg">
+  <div><div class="ftl"><span class="os">OS</span>EDUCATION CENTER</div><p class="ftd">Professional IT training in Goalpara, Assam. 12+ courses, hands-on projects, real career outcomes. Building Northeast India's tech future.</p><div style="display:flex;gap:14px;margin-top:20px"><a href="#" style="font-size:1.2rem">📘</a><a href="#" style="font-size:1.2rem">📸</a><a href="https://wa.me/919999999999" style="font-size:1.2rem" target="_blank" rel="noopener">💬</a></div></div>
+  <div><div class="fth">Courses</div><div class="ftls"><button onclick="gp('courses')">Cybersecurity</button><button onclick="gp('courses')">Full Stack Web</button><button onclick="gp('courses')">Python</button><button onclick="gp('courses')">Cloud / AWS</button><button onclick="gp('courses')">View All 12 →</button></div></div>
+  <div><div class="fth">Center</div><div class="ftls"><button onclick="gp('about')">About Us</button><button onclick="gp('gallery')">Gallery</button><button onclick="gp('gallery')">Events</button><button onclick="gp('contact')">Contact</button><button onclick="gp('portal')">Student Portal</button></div></div>
+  <div><div class="fth">Contact</div><div class="ftls"><a>Goalpara, Assam 783101</a><a href="tel:+919999999999">+91-99999 99999</a><a href="mailto:info@oseducation.in">info@oseducation.in</a><a>Mon–Sat · 10AM–7PM</a></div></div>
+</div><div class="ftb"><p>© 2024 OSEDUCATION CENTER · Goalpara, Assam · All rights reserved.</p><p>Building Northeast India's tech future </p></div></div>
+</footer>
+<a id="waf" href="https://wa.me/919999999999?text=Hi%2C%20I%27m%20interested%20in%20a%20course" target="_blank" rel="noopener" title="WhatsApp Us">💬</a>
+
+<script>
+/* ═══════════════ COURSE DATA ═══════════════ */
+const C=[
+{id:'01',nm:'Cybersecurity & Ethical Hacking',dur:'6 Months',lvl:'adv',sal:'Rs.4–10 LPA',dsc:'Penetration testing, Metasploit, Burp Suite, Nmap, OWASP Top 10. CEH & OSCP exam prep.'},
+{id:'02',nm:'Full Stack Web Development',dur:'4–6 Months',lvl:'int',sal:'Rs.3–8 LPA',dsc:'HTML, CSS, JavaScript, React, Node.js, MongoDB, JWT auth, and full cloud deployment.'},
+{id:'03',nm:'Python + Automation',dur:'2–3 Months',lvl:'beg',sal:'Rs.3–6 LPA',dsc:'Core Python, web scraping (BeautifulSoup), Selenium browser automation, scheduling.'},
+{id:'04',nm:'Cloud Computing (AWS/Azure)',dur:'2–3 Months',lvl:'int',sal:'Rs.5–12 LPA',dsc:'EC2, S3, Lambda, RDS, IAM, VPC, CloudFront. AWS Cloud Practitioner exam prep.'},
+{id:'05',nm:'AI Tools & Prompt Engineering',dur:'1 Month',lvl:'beg',sal:'Rs.2–5 LPA',dsc:'ChatGPT, Claude, Gemini, OpenAI API, prompt techniques, RAG systems, AI app building.'},
+{id:'06',nm:'Bash Scripting & Linux Admin',dur:'2 Months',lvl:'beg',sal:'Rs.3–7 LPA',dsc:'Shell scripting, cron jobs, SSH, user management, process monitoring, log analysis.'},
+{id:'07',nm:'Git & Version Control',dur:'1 Month',lvl:'beg',sal:'Add-on Skill',dsc:'Git fundamentals, branching, GitHub workflows, pull requests, CI/CD pipeline basics.'},
+{id:'08',nm:'Docker & Containerization',dur:'2 Months',lvl:'int',sal:'Rs.6–14 LPA',dsc:'Docker images, Dockerfile, Compose, networking, volumes, Docker Hub, cloud deploy.'},
+{id:'09',nm:'Networking Fundamentals (CCNA)',dur:'2–3 Months',lvl:'beg',sal:'Rs.3–8 LPA',dsc:'OSI model, subnetting, DNS, DHCP, TCP/UDP, Wireshark, VPNs. CCNA exam prep.'},
+{id:'10',nm:'Data Science & Machine Learning',dur:'4–6 Months',lvl:'adv',sal:'Rs.5–15 LPA',dsc:'Pandas, NumPy, Matplotlib, Scikit-learn, TensorFlow, Keras, Kaggle competitions.'},
+{id:'11',nm:'Mobile App Dev (Flutter)',dur:'3–4 Months',lvl:'int',sal:'Rs.4–10 LPA',dsc:'Dart language, Flutter widgets, Firebase, state management, Play Store publishing.'},
+{id:'12',nm:'API Development & Integration',dur:'1–2 Months',lvl:'int',sal:'+30% Salary Boost',dsc:'REST API design, Node.js/Express, JWT auth, Swagger docs, Postman testing.'}
+];
+const BG={beg:'<span class="badge bb">Beginner</span>',int:'<span class="badge bi">Intermediate</span>',adv:'<span class="badge bav">Advanced</span>'};
+const BL={beg:'bb',int:'bi',adv:'bav'};const BT={beg:'Beginner',int:'Intermediate',adv:'Advanced'};
+
+/* ═══════════════ DETAIL DATA ═══════════════ */
+const D={
+'01':{tag:"Think like an attacker. Get paid to protect.",about:"Master the complete penetration testing lifecycle — from reconnaissance to professional reporting. You'll use the exact tools used by security professionals at top firms worldwide. This course takes you from zero to a certified ethical hacker with a deep focus on practical exploitation.",obj:["Set up Kali Linux with 600+ pre-installed security tools in a safe virtual lab","Execute the full penetration testing methodology from recon to final report","Test web applications for all OWASP Top 10 vulnerabilities using Burp Suite","Use Metasploit, Nmap, Hashcat, Hydra, and aircrack-ng like a professional","Perform privilege escalation on both Windows and Linux targets confidently","Write professional penetration test reports with CVSS severity scoring"],cur:[{w:"Week 1–2",t:"Kali Linux & Lab Setup",x:"VirtualBox, 50+ essential Linux commands, networking fundamentals, hacking lab config"},{w:"Week 3–4",t:"Reconnaissance",x:"OSINT, WHOIS, DNS enumeration, Nmap port scanning, passive vs active recon"},{w:"Week 5–6",t:"Web App Attacks",x:"SQL Injection, XSS, CSRF, IDOR, Broken Auth — tested on DVWA using Burp Suite"},{w:"Week 7–8",t:"Exploitation with Metasploit",x:"Exploits, payloads, msfvenom, Meterpreter sessions, post-exploitation, persistence"},{w:"Week 9–10",t:"Password Cracking",x:"Hashcat dictionary/rule attacks, rainbow tables, John the Ripper, bcrypt vs MD5"},{w:"Week 11–12",t:"Privilege Escalation",x:"Linux SUID/sudo misconfigs, Windows token impersonation, LinPEAS/WinPEAS"},{w:"Week 13–20",t:"Wireless, Labs & HackTheBox",x:"WPA2 cracking, TryHackMe rooms, HackTheBox beginner machines, write first pentest report"},{w:"Week 21–24",t:"Certification Preparation",x:"eJPT exam prep (free), CEH study material, OSCP introduction and lab strategy"}],incl:["Full PDF course guide (100+ pages)","Kali Linux step-by-step lab setup","DVWA vulnerable web app environment","HackTheBox beginner path guide","Professional pentest report template","10 mock interview Q&A with answers","eJPT free exam preparation kit"],cert:[{nm:"eJPT (eLearnSecurity)",co:"FREE",tm:"2–4 weeks"},{nm:"CEH (EC-Council)",co:"~Rs.800 exam fee",tm:"2–3 months"},{nm:"OSCP (OffSec)",co:"~Rs.55,000+",tm:"6–12 months"}],proj:["Full pentest report on a VirtualBox home lab: recon → exploit → report with CVSS scoring","OWASP Top 10 audit on DVWA with executive summary and technical appendix","Python hash cracker with dictionary, brute-force, and rule-based attack modes","OSINT intelligence dashboard (Flask + WHOIS + DNS + Shodan API)","Linux server hardening + automated security audit script with HTML report"]},
+'02':{tag:"Build full applications from scratch. Deploy them live.",about:"Go from zero to a complete full-stack developer. You'll build real applications — frontend, backend, and database — then deploy them live on the cloud. Every skill you learn maps directly to what employers ask for in junior and mid-level developer job descriptions.",obj:["Build responsive websites with HTML5, CSS3, Flexbox, and Grid layouts","Write modern JavaScript ES6+ including async/await, Fetch API, and DOM manipulation","Create dynamic UIs with React.js — hooks, components, props, and state management","Build secure REST APIs with Node.js, Express.js, and MongoDB Atlas","Implement JWT authentication with bcrypt password hashing and protected routes","Deploy full-stack applications to cloud platforms like Render and Vercel"],cur:[{w:"Week 1–2",t:"HTML5 & CSS3",x:"Semantic HTML, Flexbox, Grid, responsive media queries, CSS variables, animations"},{w:"Week 3–4",t:"JavaScript ES6+",x:"Functions, closures, promises, async/await, fetch API, DOM manipulation, localStorage"},{w:"Week 5–8",t:"React.js",x:"Components, useState, useEffect, React Router v6, API calls, conditional rendering"},{w:"Week 9–11",t:"Node.js & Express",x:"Server setup, REST API design, middleware, error handling, file uploads, .env config"},{w:"Week 12–13",t:"MongoDB & Mongoose",x:"Schema design, CRUD, aggregation, indexing, populate for relational-style queries"},{w:"Week 14–15",t:"Authentication & Security",x:"JWT tokens, bcrypt, protected routes, CORS, helmet.js, express-rate-limit"},{w:"Week 16–18",t:"Deployment & CI/CD",x:"Render (backend), Vercel (frontend), MongoDB Atlas, GitHub Actions basic pipeline"},{w:"Week 19–24",t:"Capstone Project",x:"Build a complete full-stack app — blog, e-commerce, or social platform — deployed live"}],incl:["HTML/CSS/JS reference cheat sheet","React component patterns guide","Node.js + MongoDB starter template","JWT auth boilerplate code","Step-by-step deployment guide","Frontend + backend interview Q&A","Portfolio project specs with starter code"],cert:[{nm:"Meta Front-End Developer",co:"~Rs.3,500/month",tm:"6 months"},{nm:"AWS Developer Associate",co:"~Rs.12,000 exam",tm:"3 months"}],proj:["Full-stack blog (React + Node + MongoDB + JWT auth, deployed live on Render/Vercel)","Real-time chat app (Socket.io + Node.js + React with typing indicators & rooms)","E-commerce store with Razorpay payments, cart system, and admin dashboard","Developer portfolio site with Next.js, MDX blog, project showcase, and dark mode","Collaborative notes app with Firebase real-time sync and offline support"]},
+'03':{tag:"Automate anything. Let your code work for you 24/7.",about:"Python is the #1 language for automation, data, and AI. You'll go from your first line of code to building real automation tools — web scrapers, Excel report generators, email bots, and browser automation. This is the perfect first programming course with immediate, practical results.",obj:["Write clean Python from variables and loops all the way to functions and OOP classes","Work with files: read/write text, CSV, JSON, Excel (.xlsx), and PDF documents","Scrape websites using the Requests library and BeautifulSoup4 parser","Automate browser actions using Selenium WebDriver — login, click, fill forms, download","Schedule automated tasks with cron and the Python schedule library","Build real tools: daily email bots, price trackers, Excel report generators"],cur:[{w:"Week 1",t:"Python Basics",x:"Variables, data types, type conversion, operators, input/output, f-strings, math"},{w:"Week 2",t:"Control Flow & Loops",x:"if/elif/else, for/while loops, break/continue, list/dict comprehensions, enumerate"},{w:"Week 3",t:"Functions & Modules",x:"def, *args, **kwargs, lambda, decorators, scope, standard library (os, sys, datetime)"},{w:"Week 4",t:"Data Structures & OOP",x:"Lists, tuples, dicts, sets, string methods, nested structures, classes and objects"},{w:"Week 5",t:"File Handling",x:"Read/write text files, CSV module, JSON, openpyxl for Excel, pdfplumber for PDFs"},{w:"Week 6",t:"Web Scraping",x:"requests.get(), BeautifulSoup parsing, CSS selectors, pagination, rate limiting, SQLite"},{w:"Week 7",t:"Browser Automation (Selenium)",x:"Setup, find elements, clicks, form filling, WebDriverWait, screenshots, headless mode"},{w:"Week 8",t:"Automation Projects",x:"Email automation (smtplib), task scheduling, API calls, desktop notifications"}],incl:["Python syntax cheat sheet (80+ examples)","Selenium setup guide for Windows & Linux","BeautifulSoup parsing reference","openpyxl Excel guide with templates","smtplib email automation template","10 Python interview Q&A with answers","Automation project starter templates"],cert:[{nm:"PCEP — Python Entry Professional",co:"~Rs.2,500",tm:"1 month"},{nm:"PCAP — Python Associate",co:"~Rs.5,000",tm:"2–3 months"}],proj:["Morning briefing bot (weather + news + GitHub trending, emailed at 7am via cron)","Job listings tracker: scrape 3 sites + SQLite storage + daily email digest","Excel sales report generator from CSV raw data with charts using openpyxl","Browser bot for multi-step banking or government portal workflows","Price drop alert system with Telegram notification on target price hit"]},
+'04':{tag:"Deploy real infrastructure on the world's #1 cloud platform.",about:"AWS powers 30% of the internet. You'll go from zero cloud experience to deploying real applications — virtual servers, managed databases, serverless functions, and CDNs. This course includes hands-on labs for every major AWS service and full AWS Cloud Practitioner exam preparation.",obj:["Set up AWS accounts, IAM users, roles, and secure policies from scratch","Launch and manage EC2 instances — SSH access, deploy apps, auto-scaling groups","Store and globally serve files using S3 buckets and CloudFront CDN","Run managed databases with RDS (MySQL/PostgreSQL) and connect them to EC2","Build serverless APIs using Lambda functions and API Gateway","Configure VPC, subnets, security groups, route tables, and Route 53 DNS"],cur:[{w:"Week 1",t:"AWS Foundations & IAM",x:"Account setup, IAM users/roles/policies, MFA, least privilege, AWS CLI config"},{w:"Week 2",t:"EC2 — Virtual Servers",x:"Launch instances, SSH, security groups, Elastic IP, AMIs, user-data bootstrap scripts"},{w:"Week 3",t:"S3 — Object Storage",x:"Buckets, permissions, static website hosting, versioning, lifecycle rules, pre-signed URLs"},{w:"Week 4",t:"RDS — Managed Databases",x:"Create PostgreSQL/MySQL, connect from EC2, automated backups, parameter groups"},{w:"Week 5",t:"Lambda & API Gateway",x:"Serverless functions, event triggers, environment variables, layers, REST API creation"},{w:"Week 6",t:"VPC & Networking",x:"Subnets, route tables, internet gateway, NAT gateway, security groups vs NACLs"},{w:"Week 7",t:"CloudFront & Route 53",x:"CDN distribution for S3, custom domain, HTTPS with ACM certificates, health checks"},{w:"Week 8",t:"CloudWatch & Exam Prep",x:"Metrics, alarms, auto-scaling, ALB — then full review for AWS CCP/SAA certification"}],incl:["AWS CLI setup guide","IAM policy templates for common use cases","EC2 deployment checklist","S3 static site step-by-step","Lambda function starter templates","VPC architecture reference diagram","CCP & SAA exam prep notes","10 AWS interview Q&A"],cert:[{nm:"AWS Cloud Practitioner (CCP)",co:"~Rs.12,000 exam",tm:"4–6 weeks"},{nm:"AWS Solutions Architect Associate",co:"~Rs.12,000 exam",tm:"2–3 months"},{nm:"AZ-900 Microsoft Azure",co:"~Rs.3,600 exam",tm:"2–3 weeks"}],proj:["Serverless URL shortener (Lambda + API Gateway + DynamoDB + custom domain)","Static React site on S3 + CloudFront + ACM HTTPS + Route 53 custom domain","Multi-tier app on EC2 Auto Scaling + RDS + Application Load Balancer","Automated RDS snapshot system using EventBridge + Lambda + SNS email alert","AWS cost anomaly monitor (CloudWatch → Lambda → Slack webhook notification)"]},
+'05':{tag:"Master AI tools reshaping every industry — before everyone else.",about:"AI tools are transforming every job. In this intensive 1-month course you'll write high-quality prompts, integrate LLM APIs into real Python applications, and build AI-powered workflows that save hours every week. No prior AI experience needed.",obj:["Write effective prompts using zero-shot, few-shot, and chain-of-thought techniques","Use ChatGPT, Claude, Gemini, and Perplexity professionally for real work tasks","Integrate the OpenAI API and Anthropic Claude API into Python applications","Build a RAG chatbot that answers questions from your own documents (PDF/web)","Automate content generation, code review, data extraction, and summarisation tasks","Understand AI ethics, hallucination risks, and responsible deployment practices"],cur:[{w:"Week 1",t:"Prompt Engineering Basics",x:"Zero-shot, one-shot, few-shot prompting, role prompting, output format, constraints"},{w:"Week 2",t:"Advanced Techniques",x:"Chain-of-thought, prompt chaining, tree-of-thought, ReAct pattern, system prompts"},{w:"Week 3",t:"API Integration in Python",x:"OpenAI API, Anthropic Claude API, streaming responses, cost management, token counting"},{w:"Week 4",t:"Build Your AI App",x:"RAG chatbot (PDF + ChromaDB), AI writing assistant, or code reviewer — your choice"}],incl:["Prompt engineering cheat sheet (50+ proven patterns)","OpenAI API Python starter code","Anthropic Claude API starter code","RAG implementation template (ChromaDB + LangChain)","AI tools comparison guide","Prompt testing & evaluation framework","10 AI/ML interview Q&A"],cert:[{nm:"Build 3 AI Projects (portfolio > cert)",co:"Portfolio value",tm:"1 month"}],proj:["AI writing assistant (React + Node + streaming GPT-4 or Claude API responses)","GitHub PR code reviewer bot (GitHub webhooks + OpenAI, auto-comments on PRs)","RAG document chatbot (PDF upload + ChromaDB + Claude API, deployed on Render)","Multi-model prompt tester (GPT-4 vs Claude vs Gemini side-by-side comparison)","AI image generation gallery (DALL-E 3 + S3 storage + React drag-and-drop UI)"]},
+'06':{tag:"Make Linux do the heavy lifting — automate everything with Bash.",about:"Linux powers 96% of the world's servers. Whether you're heading into DevOps, cloud, cybersecurity, or sysadmin roles, Linux and Bash scripting are non-negotiable foundation skills. This course turns you into a confident Linux administrator who can automate any server task.",obj:["Write powerful Bash scripts with variables, loops, conditions, and functions","Manage Linux users, groups, file permissions, and SSH key-based access","Monitor system health: CPU, memory, disk usage, processes, and network stats","Schedule automated tasks with cron and manage systemd services confidently","Process and analyse log files using grep with regex, awk field processing, and sed","Configure UFW/iptables firewall rules and harden a Linux server for production"],cur:[{w:"Week 1",t:"Bash Scripting Basics",x:"Variables, strings, arithmetic, arrays, special variables ($?, $#, $@), exit codes"},{w:"Week 2",t:"Control Flow & Functions",x:"if/elif/else, case, for/while/until loops, functions, local variables, return values"},{w:"Week 3",t:"File Operations & Permissions",x:"chmod, chown, useradd/usermod, SSH key setup, sudo, environment variables"},{w:"Week 4",t:"Processes & Scheduling",x:"ps, kill, systemctl, cron jobs, log rotation, at command, background/foreground jobs"},{w:"Week 5",t:"Networking & Firewall",x:"ss, netstat, UFW rules, curl/wget, ping/traceroute, /etc/hosts, troubleshooting"},{w:"Week 6",t:"Text Processing",x:"grep with regex, awk field processing, sed substitution, cut/sort/uniq/wc pipeline"},{w:"Week 7–8",t:"Capstone Projects",x:"Automated backup system, server health monitor with email alerts, deployment script"}],incl:["Bash scripting reference card (80+ examples)","Linux command cheat sheet (100+ commands)","SSH setup & key management guide","crontab syntax and examples guide","UFW firewall rules template","Server hardening checklist (CIS benchmark)","10 Linux admin interview Q&A"],cert:[{nm:"LPIC-1 Linux Administrator",co:"~Rs.9,000 exam",tm:"2–3 months"},{nm:"RHCSA Red Hat",co:"~Rs.20,000+ exam",tm:"3–4 months"}],proj:["Server health monitor (CPU/RAM/disk/services, cron-triggered email alerts)","Automated deployment script (git pull → build → restart → health check → rollback)","Nginx access log analyser (top IPs, status codes, hourly traffic — HTML report output)","Encrypted incremental S3 backup with grandfather-father-son retention policy","Interactive user management CLI tool with full audit logging to syslog"]},
+'07':{tag:"Version control is the foundation of every professional dev team.",about:"Every tech job requires Git — without exception. This compact 1-month course covers everything from basic commits to advanced branching strategies, open source contribution, and GitHub Actions CI/CD pipelines. An essential skill that immediately makes you stand out.",obj:["Track changes with git init, add, commit, status, log, and diff confidently","Work with branches — create, merge, rebase, and resolve conflicts cleanly","Collaborate on GitHub using forks, pull requests, and structured code reviews","Write meaningful commit messages following the Conventional Commits standard","Use git stash, cherry-pick, bisect, reflog, and annotated tags for advanced work","Set up GitHub Actions CI/CD pipelines for automated testing and cloud deployment"],cur:[{w:"Week 1",t:"Git Fundamentals",x:"init, add, commit, status, log, diff, .gitignore, git config, undoing changes"},{w:"Week 2",t:"Branching & Merging",x:"branch, checkout, merge, rebase, stash, cherry-pick, conflict resolution, GitFlow"},{w:"Week 3",t:"GitHub & Collaboration",x:"Fork, clone, push, pull requests, code review, issues, projects, branch protection"},{w:"Week 4",t:"Advanced Git & CI/CD",x:"Tags, releases, git bisect, git blame, GitHub Actions CI pipeline, open source contrib"}],incl:["Git commands cheat sheet (40+ commands)","GitFlow + GitHub Flow branching guide","PR description template","Conventional Commits message guide",".gitignore templates (Node, Python, Java)","GitHub Actions YAML starter workflow","10 Git interview Q&A with answers"],cert:[{nm:"GitHub Actions Certification",co:"FREE (beta)",tm:"1–2 weeks"}],proj:["GitFlow demo repo with full branching, PR templates, and branch protection rules","Real open source contribution — actual PR merged into a 100+ star project","GitHub Actions CI/CD pipeline: lint → test → build → deploy to staging + production","Git history visualiser using Python + Plotly: commits over time and contributor graphs","Monorepo setup (React + Node + shared utils) with path-filtered CI/CD using Nx"]},
+'08':{tag:"Package your apps once — run them identically everywhere.",about:"Docker is now the standard way to build, ship, and run software. You'll containerise applications, orchestrate multi-service environments, and deploy containers to the cloud — skills required in virtually every modern DevOps, backend, and full-stack developer role.",obj:["Understand Docker images, containers, layers, registries, and the core architecture","Write optimised Dockerfiles with multi-stage builds and minimal attack surface","Run multi-container apps with Docker Compose (app + database + Redis + nginx)","Push images to Docker Hub and AWS ECR private container registries","Secure containers: non-root users, read-only filesystems, secrets management","Introduction to Kubernetes — pods, deployments, services, and kubectl basics"],cur:[{w:"Week 1",t:"Docker Core Concepts",x:"docker run/stop/rm/exec, ps, logs, images, pull/push, port mapping, named volumes"},{w:"Week 2",t:"Writing Dockerfiles",x:"FROM, RUN, COPY, WORKDIR, EXPOSE, CMD, ENTRYPOINT, .dockerignore, multi-stage"},{w:"Week 3",t:"Docker Compose",x:"Services, networks, named volumes, depends_on, env files, health checks, scale"},{w:"Week 4",t:"Registry, Security & K8s Intro",x:"Docker Hub, AWS ECR, container scanning with Trivy, Kubernetes pods/deployments"}],incl:["Dockerfile best practices guide","Docker Compose templates (Node+Mongo, Python+Postgres, nginx gateway)","Container security hardening checklist","Docker Hub & ECR setup guide","Kubernetes intro cheat sheet (kubectl commands)","CI/CD with Docker GitHub Actions workflow","10 Docker & DevOps interview Q&A"],cert:[{nm:"Docker Certified Associate (DCA)",co:"~Rs.15,000 exam",tm:"2 months"},{nm:"CKA — Certified Kubernetes Admin",co:"~Rs.30,000 exam",tm:"3–4 months"}],proj:["Dockerised full-stack app (React + Node + MongoDB with Compose + nginx gateway)","CI/CD: GitHub Actions build → Trivy scan → push ECR → deploy to ECS Fargate","Microservices demo: 3 services + internal Docker network + nginx API gateway","Dev environment container (.devcontainer for VS Code with all tools pre-installed)","Container resource monitor using cAdvisor + Prometheus + Grafana dashboard"]},
+'09':{tag:"Understand how the internet works — at every layer, byte by byte.",about:"Networking is the foundation beneath everything in tech. Whether you're heading into cloud, cybersecurity, or sysadmin roles, you must understand how data moves from point A to B. This course covers the theory and the hands-on diagnostic tools IT professionals use every single day.",obj:["Explain all 7 OSI layers and trace data flow through each one with real examples","Configure IPv4 addressing, subnetting, and CIDR notation correctly every time","Diagnose network issues using ping, traceroute, dig, ss, and Wireshark captures","Understand TCP vs UDP, the 3-way handshake, and common well-known port numbers","Configure DNS, DHCP, and NAT — and explain exactly how they work under the hood","Set up firewalls, WireGuard VPNs, and basic network security controls from scratch"],cur:[{w:"Week 1",t:"OSI Model & Ethernet",x:"All 7 OSI layers with real examples, Ethernet frames, MAC addresses, switches, ARP"},{w:"Week 2",t:"IP Addressing & Subnetting",x:"IPv4 classes, CIDR notation, 30+ subnetting exercises with answers, NAT, IPv6 intro"},{w:"Week 3",t:"Routing",x:"Default gateways, static routes, routing tables, RIP/OSPF concepts, packet forwarding"},{w:"Week 4",t:"Transport Layer",x:"TCP 3-way handshake, TCP vs UDP differences, common ports (21,22,53,80,443,3306)"},{w:"Week 5",t:"Application Protocols",x:"DNS resolution step-by-step, DHCP process, HTTP/HTTPS, SSH, SMTP/IMAP internals"},{w:"Week 6",t:"Diagnostic Tools Lab",x:"Wireshark packet capture, Nmap scans, ping/traceroute/dig/ss — capture real traffic"},{w:"Week 7–8",t:"Security & Certification Prep",x:"Firewalls, WireGuard VPN setup, IDS/IPS intro, Cisco Packet Tracer labs, CCNA prep"}],incl:["OSI model reference card","Subnetting practice sheet (50 exercises + answers)","Common ports & protocols cheat sheet","Wireshark display filter reference","Cisco Packet Tracer lab files","WireGuard VPN setup guide","10 CCNA-style interview Q&A"],cert:[{nm:"CompTIA Network+",co:"~Rs.18,000 exam",tm:"2–3 months"},{nm:"CCNA — Cisco",co:"~Rs.25,000 exam",tm:"4–6 months"}],proj:["Network scanner dashboard (Python + nmap3 + Flask + React UI, LAN auto-discover)","Packet analyser using scapy: protocol distribution, DNS queries, HTTP method stats","DNS health checker CLI (A/MX/TXT/NS from 3 resolvers + DNSSEC validation)","Home network monitor (ping sweep, device detection, uptime log, Telegram alerts)","WireGuard VPN server setup with deployment guide and automated client config generator"]},
+'10':{tag:"Turn data into decisions — and land the highest-paid tech jobs.",about:"Data Science and ML are the highest-paid skills in tech. This advanced course takes you from loading your first dataset to training deep neural networks. You'll work with real data, enter Kaggle competitions, and build a portfolio that data science recruiters recognise immediately.",obj:["Manipulate and clean large messy datasets using Pandas and NumPy efficiently","Create insightful visualisations with Matplotlib, Seaborn, and interactive Plotly charts","Build and evaluate ML models with Scikit-learn: regression, classification, clustering","Tune hyperparameters with GridSearchCV, RandomizedSearch, and cross-validation","Build neural networks with TensorFlow/Keras for image and text classification tasks","Complete an end-to-end Kaggle competition from EDA to final leaderboard submission"],cur:[{w:"Week 1–2",t:"NumPy & Pandas",x:"Arrays, broadcasting, DataFrames, groupby, merge, pivot tables, missing data handling"},{w:"Week 3–4",t:"Data Visualisation",x:"Matplotlib (line, bar, scatter, histogram), Seaborn (heatmaps, regplot), Plotly charts"},{w:"Week 5–6",t:"Scikit-learn Basics",x:"Preprocessing pipeline, train/test split, cross-validation, LinearRegression, LogisticRegression, SVM"},{w:"Week 7–8",t:"Evaluation & Tuning",x:"Confusion matrix, ROC-AUC, precision/recall/F1, GridSearchCV, feature selection"},{w:"Week 9–10",t:"Ensemble Methods",x:"Random Forest, XGBoost, LightGBM, CatBoost, SHAP values, model stacking techniques"},{w:"Week 11–14",t:"Deep Learning (TF/Keras)",x:"Dense layers, activations, optimisers, Dropout, CNNs for image classification, early stopping"},{w:"Week 15–18",t:"End-to-End Kaggle",x:"EDA → feature engineering → 5+ models → tuning → ensemble → submission + write-up"},{w:"Week 19–24",t:"Specialise",x:"Choose: NLP (HuggingFace transformers), computer vision (transfer learning), or time series"}],incl:["Pandas & NumPy cheat sheets","Scikit-learn ML pipeline boilerplate template","EDA notebook template with standard checks","Kaggle competition starter notebook","TensorFlow/Keras model templates","Feature engineering techniques guide","10 DS/ML interview Q&A with answers"],cert:[{nm:"Google Data Analytics Certificate",co:"~Rs.3,500/month",tm:"6 months"},{nm:"IBM Data Science Professional",co:"~Rs.3,500/month",tm:"3–4 months"}],proj:["End-to-end Kaggle competition with Medium write-up (top 20% target, 5+ models)","Real-time anomaly detection dashboard (Plotly Dash + Isolation Forest + live data feed)","NLP sentiment classifier (fine-tuned BERT + FastAPI + React UI, deployed on Render)","Computer vision classifier (custom CNN + FastAPI + drag-and-drop image upload UI)","ML model leaderboard (6 algorithms compared + MLflow tracking + Plotly Dash interface)"]},
+'11':{tag:"Write one codebase. Publish on Android and iOS.",about:"Flutter lets you build natively compiled apps for mobile, web, and desktop from a single codebase. You'll learn Dart from scratch, build beautiful UIs with Flutter widgets, integrate Firebase for backend services, and publish your first app on Google Play Store by the end of this course.",obj:["Write Dart from variables and classes all the way to async/await, Futures, and Streams","Build responsive UIs with Flutter widgets: Column, Row, ListView, Stack, and custom widgets","Manage app state cleanly using setState and the Provider pattern","Integrate Firebase Auth (email + Google Sign-In), Firestore CRUD, and Firebase Storage","Implement navigation with GoRouter including nested routes and deep linking","Sign, build, and publish a real Flutter app to Google Play Store step by step"],cur:[{w:"Week 1",t:"Dart Fundamentals",x:"Variables, null safety, functions, classes, inheritance, mixins, async/await, Futures/Streams"},{w:"Week 2",t:"Flutter UI Basics",x:"MaterialApp, Scaffold, Text, Container, Column, Row, icons, images, themes, dark mode"},{w:"Week 3",t:"Layouts & Lists",x:"ListView, GridView, Stack, Expanded, Flexible, SliverList, CustomScrollView, responsive"},{w:"Week 4",t:"State Management",x:"setState basics, Provider pattern — ChangeNotifier, Consumer, context.read vs context.watch"},{w:"Week 5–6",t:"Navigation & GoRouter",x:"GoRouter setup, route params, nested routes, bottom nav bar, passing data between screens"},{w:"Week 7–8",t:"Firebase Integration",x:"Auth (email + Google), Firestore CRUD, StreamBuilder, Firebase Storage file uploads"},{w:"Week 9–10",t:"Animations & Local Storage",x:"Hero animations, AnimatedContainer, SharedPreferences, sqflite local database"},{w:"Week 11–12",t:"Build & Publish",x:"Test on real Android device, generate signed .aab, Play Console upload, store listing"}],incl:["Dart language quick reference card","Flutter widget catalogue (50+ widgets)","Firebase Android + iOS setup guide","Provider state management boilerplate","GoRouter navigation template","Google Play Store submission checklist","10 Flutter interview Q&A with answers"],cert:[{nm:"Associate Android Developer",co:"~Rs.10,000 exam",tm:"2–3 months"}],proj:["Flutter todo app (Firebase Auth + Firestore + offline cache + local push notifications)","Real-time group chat app (Firebase, push notifications, image sharing, read receipts)","Fitness tracker app (sqflite, fl_chart progress charts, rest timer, CSV export)","News reader (NewsAPI, infinite scroll, bookmarks, offline cache, in-app WebView)","E-commerce mobile app (Firebase + Razorpay + order tracking + wishlist + reviews)"]},
+'12':{tag:"APIs are the building blocks of every modern application.",about:"Whether you're a frontend developer integrating third-party services or a backend developer building products, strong API skills deliver a 30%+ salary boost. This course covers REST API design, secure authentication, professional documentation, and comprehensive testing.",obj:["Design RESTful APIs following correct resource naming and HTTP method semantics","Build production APIs with Node.js/Express — middleware, validation, error handling","Implement JWT auth with access + refresh token rotation using secure httpOnly cookies","Document APIs with Swagger/OpenAPI 3.0 and build Postman test collections","Integrate third-party APIs (Razorpay, Twilio, SendGrid, OpenWeather) into applications","Deploy APIs to cloud with rate limiting, structured logging, and health check endpoints"],cur:[{w:"Week 1",t:"REST Principles",x:"HTTP methods, status codes, resource naming (/users/:id), statelessness, idempotency"},{w:"Week 2",t:"Building APIs with Express",x:"Routes, controllers, Joi validation, middleware chain, centralised error handler, rate limiting"},{w:"Week 3",t:"Authentication & Security",x:"JWT access + refresh rotation, bcrypt, RBAC middleware, CORS policy, helmet.js, API keys"},{w:"Week 4",t:"Documentation, Testing & Deploy",x:"Swagger UI, Postman collections with tests, Newman CLI in CI, Render deploy, GitHub Actions"}],incl:["REST API design style guide","JWT auth boilerplate (Node + Express + MongoDB)","Swagger/OpenAPI 3.0 template","Postman collection starter with pre-written tests","API security hardening checklist","Rate limiting + structured logging setup","10 API design interview Q&A"],cert:[{nm:"Postman API Student Expert",co:"FREE",tm:"1 week"},{nm:"AWS Developer Associate",co:"~Rs.12,000 exam",tm:"2–3 months"}],proj:["Full auth REST API (JWT refresh rotation, RBAC roles, Swagger docs, Jest integration tests)","Public API aggregator (weather + news + currency exchange, Redis caching, rate limiting)","Webhook handler service (Razorpay/GitHub HMAC verification, Bull queue, auto-retry)","API gateway (http-proxy-middleware, JWT auth, rate limit, structured logging → 3 microservices)","GraphQL API (Apollo Server + MongoDB, queries/mutations/subscriptions, DataLoader N+1 fix)"]}
+};
+
+/* ═══════════════ CARD RENDER ═══════════════ */
+function card(c){
+  return`<div class="cc" onclick="od('${c.id}')">
+  <div class="cc-num">Course ${c.id}</div>${BG[c.lvl]}
+  <div class="cc-nm">${c.nm}</div>
+  <div class="cc-dur">⏱ ${c.dur}</div>
+  <p class="cc-dsc">${c.dsc}</p>
+  <div class="cc-ft"><div class="cc-sal">${c.sal}</div>
+  <button class="cc-enr" onclick="event.stopPropagation();gp('contact')">Enroll →</button></div>
+  </div>`;
+}
+function rh(){document.getElementById('hgrid').innerHTML=C.slice(0,6).map(c=>card(c)).join('');it();}
+function ra(f){const l=f==='all'?C:C.filter(c=>c.lvl===f);document.getElementById('agrid').innerHTML=l.map(c=>card(c)).join('');it();}
+function flt(f,b){document.querySelectorAll('.fb').forEach(x=>x.classList.remove('active'));b.classList.add('active');ra(f);}
+
+/* ═══════════════ OPEN DETAIL ═══════════════ */
+function od(id){
+  const c=C.find(x=>x.id===id),d=D[id];if(!c||!d)return;
+  document.getElementById('cd-num').textContent='COURSE '+id;
+  document.getElementById('cd-nm').textContent=c.nm;
+  document.getElementById('cd-tag').textContent=d.tag;
+  document.getElementById('cd-cta-nm').textContent=c.nm;
+  const b=document.getElementById('cd-badge');
+  b.className='badge '+BL[c.lvl];b.textContent=BT[c.lvl];
+  document.getElementById('cd-meta').innerHTML=`
+    <div class="cd-ms"><div class="cd-msv ca">${c.sal}</div><div class="cd-msl">Salary Range</div></div>
+    <div class="cd-ms"><div class="cd-msv">${c.dur}</div><div class="cd-msl">Duration</div></div>
+    <div class="cd-ms"><div class="cd-msv">${BT[c.lvl]}</div><div class="cd-msl">Level</div></div>
+    <div class="cd-ms"><div class="cd-msv">100%</div><div class="cd-msl">Hands-on</div></div>`;
+  document.getElementById('cd-about').textContent=d.about;
+  document.getElementById('cd-qk').innerHTML=`
+    <div class="cd-qki"><div class="cd-qkic">⏱</div><div><div class="cd-qkv">${c.dur}</div><div class="cd-qkl">Duration</div></div></div>
+    <div class="cd-qki"><div class="cd-qkic"></div><div><div class="cd-qkv">${BT[c.lvl]}</div><div class="cd-qkl">Level</div></div></div>
+    <div class="cd-qki"><div class="cd-qkic"></div><div><div class="cd-qkv">${c.sal}</div><div class="cd-qkl">Salary Potential</div></div></div>
+    <div class="cd-qki"><div class="cd-qkic"></div><div><div class="cd-qkv">Certificate</div><div class="cd-qkl">On Completion</div></div></div>`;
+  document.getElementById('cd-obj').innerHTML=d.obj.map(o=>`<div class="obi"><div class="obt">✓</div><div class="obx">${o}</div></div>`).join('');
+  document.getElementById('cd-cur').innerHTML=d.cur.map(t=>`<div class="tli"><div class="tlw">${t.w}</div><div class="tlt">${t.t}</div><div class="tlx">${t.x}</div></div>`).join('');
+  document.getElementById('cd-incl').innerHTML=d.incl.map(i=>`<li>${i}</li>`).join('');
+  document.getElementById('cd-cert').innerHTML=d.cert.map(ct=>`<div class="cert-item"><div class="cert-nm">${ct.nm}</div><div class="cert-mt"><span class="cert-co">${ct.co}</span> · ${ct.tm}</div></div>`).join('');
+  document.getElementById('cd-proj').innerHTML=d.proj.map((p,i)=>{const pts=p.split(/\s*\(/);return`<div class="prj"><div class="prj-n">0${i+1}</div><div><div class="prj-t">${pts[0]}</div><div class="prj-x">${pts[1]?'('+pts.slice(1).join('('):''}</div></div></div>`;}).join('');
+  gp('cd');
+}
+
+/* ═══════════════ PAGE ROUTING ═══════════════ */
+const NM={home:0,courses:1,about:2,gallery:3,contact:4};
+function gp(name,el){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  const pg=document.getElementById('page-'+name);if(pg)pg.classList.add('active');
+  document.querySelectorAll('.nls a').forEach((a,i)=>{a.classList.toggle('active',NM[name]===i)});
+  document.querySelectorAll('#mm a').forEach((a,i)=>{a.classList.toggle('active',NM[name]===i)});
+  const sp=document.getElementById('sprg');
+  sp.style.display=name==='cd'?'block':'none';sp.style.width='0';
+  document.getElementById('footer').style.display=name==='portal'?'none':'';
+  if(name==='home')rh();if(name==='courses')ra('all');
+  window.scrollTo({top:0,behavior:'smooth'});
+  setTimeout(ir,120);
+}
+function tmm(){const m=document.getElementById('mm'),h=document.getElementById('hm');const o=m.classList.toggle('open');h.classList.toggle('open',o);document.body.style.overflow=o?'hidden':'';}
+function sbf(e){e.preventDefault();const ok=document.getElementById('fok');ok.classList.add('show');e.target.reset();setTimeout(()=>ok.classList.remove('show'),7000);}
+
+/* ═══════════════ 3D CARD TILT ═══════════════ */
+function it(){
+  if(window.matchMedia('(hover:none)').matches)return;
+  document.querySelectorAll('.page.active .cc').forEach(c=>{
+    c.onmousemove=function(e){
+      const r=this.getBoundingClientRect();
+      const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      this.style.transform=`perspective(700px) rotateY(${x*9}deg) rotateX(${-y*9}deg) translateZ(10px)`;
+      this.style.transition='background .12s,color .12s,transform .06s';
+    };
+    c.onmouseleave=function(){
+      this.style.transform='perspective(700px) rotateY(0deg) rotateX(0deg) translateZ(0px)';
+      this.style.transition='background .12s,color .12s,transform .4s ease';
+    };
+  });
+}
+
+/* ═══════════════ SCROLL REVEAL ═══════════════ */
+let rObs;
+function ir(){
+  if(rObs)rObs.disconnect();
+  rObs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rObs.unobserve(e.target);}});},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.page.active [data-r]').forEach(el=>rObs.observe(el));
+}
+
+/* ═══════════════ PARALLAX + PROGRESS ═══════════════ */
+window.addEventListener('scroll',()=>{
+  const gh=document.getElementById('hghost');
+  if(gh&&document.getElementById('page-home').classList.contains('active'))
+    gh.style.transform=`translateY(calc(-50% + ${window.scrollY*.22}px))`;
+  if(document.getElementById('page-cd').classList.contains('active')){
+    const p=window.scrollY/(document.body.scrollHeight-window.innerHeight)*100;
+    document.getElementById('sprg').style.width=Math.min(p,100)+'%';
+  }
+},{passive:true});
+
+/* ═══════════════ INIT ═══════════════ */
+rh();ra('all');setTimeout(ir,180);
+</script>
+</body>
+</html>
